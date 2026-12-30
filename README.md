@@ -1,3 +1,7 @@
+> [!CAUTION]
+> # 🛑 DO NOT CONTACT ME IN GAME ABOUT THIRD-PARTY CONTENT OR ADD-ONS 🛑
+> **This means no tells, no party chat, no linkshell chat. Do not bring it up in game at all.**
+
 # Limbus Helper
 
 > **LimbusHelper now lives in [EnemyBar2](https://github.com/linktri3363/EnemyBar2)** as its Limbus
